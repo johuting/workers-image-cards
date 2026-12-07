@@ -1,0 +1,28 @@
+{
+  "name": "workers-image-cards",
+  "version": "0.1.0",
+  "description": "Generate shareable PNG image cards from text entirely inside a Cloudflare Worker — SVG layout, embedded fonts, resvg-wasm. No browser, no image service.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "fonts": "node scripts/gen-fonts.mjs",
+    "render": "tsx scripts/render-cards.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.scripts.json"
+  },
+  "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@fontsource/inter": "^5.2.8",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "wrangler": "^4.45.0"
+  }
+}

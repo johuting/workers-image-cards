@@ -1,0 +1,9 @@
+{
+  // Placeholder config: set your own name and (optionally) account_id, then
+  // `npx wrangler deploy`. The .wasm import is handled by wrangler natively.
+  "name": "workers-image-cards",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-11-01"
+  // "account_id": "YOUR_ACCOUNT_ID",
+  // "routes": [{ "pattern": "cards.example.com", "custom_domain": true }]
+}
